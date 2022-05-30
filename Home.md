@@ -23,4 +23,23 @@ Subscript | <sub> </sub> |   | <sub>This is a subscript text</sub> | This is a 
 Superscript | <sup> </sup> |   | <sup>This is a superscript text</sup>
 
 
+Quoting code
+You can call out code or a command within a sentence with single backticks. The text within the backticks will not be formatted. You can also press the Command+E (Mac) or Ctrl+E (Windows/Linux) keyboard shortcut to insert the backticks for a code block within a line of Markdown.
+
+Use `git status` to list all new or modified files that haven't yet been committed.
+Rendered inline code block
+
+To format code or text into its own distinct block, use triple backticks.
+
+Some basic Git commands are:
+```
+git status
+git add
+git commit
+```
+
+## Links
+You can create an inline link by wrapping link text in brackets [ ], and then wrapping the URL in parentheses ( ).
+
+Consult [patsicko github](https://github.com/patsicko/book-app-store/wiki)
 
