@@ -1,5 +1,6 @@
 # Basic writing and formatting syntax
-## Headings
+### By Patrick
+##  How to create Headings with Markdown
 
 To create a heading, add one to six `#` symbols before your heading text. The number of `#` you use will determine the size of the heading.
 `#` The largest heading
@@ -42,4 +43,6 @@ git commit
 You can create an inline link by wrapping link text in brackets [ ], and then wrapping the URL in parentheses ( ).
 
 Consult [patsicko wiki on github for Markdown guide](https://github.com/patsicko/book-app-store/wiki)
+
+![laptop](https://cdn.vox-cdn.com/thumbor/pAkfWUklgMYuSpEqWnDP6wwHL2c=/0x33:640x393/1600x900/cdn.vox-cdn.com/assets/3813353/lenovox1carbon.jpg)
 
