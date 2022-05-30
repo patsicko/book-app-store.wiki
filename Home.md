@@ -1,0 +1,26 @@
+#Basic writing and formatting syntax
+##Headings
+
+To create a heading, add one to six `#` symbols before your heading text. The number of `#` you use will determine the size of the heading.
+`#` The largest heading
+`##` The second largest heading
+`######` The smallest heading
+
+# The largest heading
+## The second largest heading
+###### The smallest heading
+
+<h2 id="styling-text" style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-weight: 600; font-size: 1.5em; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); padding-top: 1rem; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Styling text</h2><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">You can indicate emphasis with bold, italic, strikethrough, subscript, or superscript text in comment fields and<span> </span><code style="box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; padding: 0.2em 0.4em; margin: 0px; background-color: var(--color-neutral-muted); border-radius: 6px;">.md</code><span> </span>files.</p>
+
+Style | Syntax | Keyboard shortcut | Example | Output
+-- | -- | -- | -- | --
+Bold | ** ** or __ __ | Command+B (Mac) or Ctrl+B (Windows/Linux) | **This is bold text** | This is bold text
+Italic | * * or _ _ | Command+I (Mac) or Ctrl+I (Windows/Linux) | *This text is italicized* | This text is italicized
+Strikethrough | ~~ ~~ |   | ~~This was mistaken text~~ | This was mistaken text
+Bold and nested italic | ** ** and _ _ |   | **This text is _extremely_ important** | This text is extremely important
+All bold and italic | *** *** |   | ***All this text is important*** | All this text is important
+Subscript | <sub> </sub> |   | <sub>This is a subscript text</sub> | This is a subscript text
+Superscript | <sup> </sup> |   | <sup>This is a superscript text</sup>
+
+
+
