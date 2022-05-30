@@ -1,7 +1,12 @@
-# Basic writing and formatting syntax
-##### By Patrick
 
-___
+#MARKDOWN SYNTAX GUIDE
+##### By Patrick
+##What is markdown?
+Markdown is a [lightweight markup language](https://en.wikipedia.org/wiki/Lightweight_markup_language) for creating [formatted text](https://en.wikipedia.org/wiki/Formatted_text) using a [plain-text editor](https://en.wikipedia.org/wiki/Text_editor). [
+ Markdown is widely used in [blogging](https://en.wikipedia.org/wiki/Blog), [instant messaging](https://en.wikipedia.org/wiki/Instant_messaging), [online forums](https://en.wikipedia.org/wiki/Online_forums), [collaborative software](https://en.wikipedia.org/wiki/Collaborative_software), [documentation](https://en.wikipedia.org/wiki/Documentation) pages, and [readme files](https://en.wikipedia.org/wiki/README).
+
+# Basic writing and formatting syntax
+__
 ##  How to create Headings with Markdown
 
 To create a heading, add one to six `#` symbols before your heading text. The number of `#` you use will determine the size of the heading.
