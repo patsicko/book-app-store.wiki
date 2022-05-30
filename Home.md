@@ -11,6 +11,19 @@ To create a heading, add one to six `#` symbols before your heading text. The nu
 ## The second largest heading
 ###### The smallest heading
 
+
+
+Markdown | HTML | Rendered Output
+-- | -- | --
+# Heading level 1 | <h1>Heading level 1</h1> | Heading level 1
+## Heading level 2 | <h2>Heading level 2</h2> | Heading level 2
+### Heading level 3 | <h3>Heading level 3</h3> | Heading level 3
+#### Heading level 4 | <h4>Heading level 4</h4> | Heading level 4
+##### Heading level 5 | <h5>Heading level 5</h5> | Heading level 5
+###### Heading level 6 | <h6>Heading level 6</h6> | Heading level 6
+
+<br class="Apple-interchange-newline">
+
 <h2 id="styling-text" style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-weight: 600; font-size: 1.5em; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); padding-top: 1rem; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Styling text</h2><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">You can indicate emphasis with bold, italic, strikethrough, subscript, or superscript text in comment fields and<span> </span><code style="box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; padding: 0.2em 0.4em; margin: 0px; background-color: var(--color-neutral-muted); border-radius: 6px;">.md</code><span> </span>files.</p>
 
 Style | Syntax | Keyboard shortcut | Example | Output
