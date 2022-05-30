@@ -48,5 +48,8 @@ Consult [patsicko wiki on github for Markdown guide](https://github.com/patsicko
 
 You can display an image by adding `!` and wrapping the alt text in `[ ]`. Then wrap the link for the image in parentheses `()`.
 
+Here is an example
+`![laptop](https://cdn.vox-cdn.com/thumbor/pAkfWUklgMYuSpEqWnDP6wwHL2c=/0x33:640x393/1600x900/cdn.vox-cdn.com/assets/3813353/lenovox1carbon.jpg)`
+
 ![laptop](https://cdn.vox-cdn.com/thumbor/pAkfWUklgMYuSpEqWnDP6wwHL2c=/0x33:640x393/1600x900/cdn.vox-cdn.com/assets/3813353/lenovox1carbon.jpg)
 
