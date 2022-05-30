@@ -73,15 +73,7 @@ eg:
 3. Third item
 4. Fourth item`
 
-`1. First item
-1. Second item
-1. Third item
-1. Fourth item`
 
-`1. First item
-8. Second item
-3. Third item
-5. Fourth item`
 
 **output
 1. First item
@@ -107,13 +99,5 @@ eg:
 
 ## Unordered Lists
 To create an unordered list, add dashes `(-)`, asterisks `(*)`, or plus signs `(+)` in front of line items. Indent one or more items to create a nested list.
-Eg:
-
-**Markdown
-- First item
-- Second item
-- Third item
-- Fourth item
-
 
 
