@@ -1,5 +1,5 @@
 # Basic writing and formatting syntax
-##### By Patrick
+_##### By Patrick
 ##  How to create Headings with Markdown
 
 To create a heading, add one to six `#` symbols before your heading text. The number of `#` you use will determine the size of the heading.
@@ -75,7 +75,7 @@ eg:
 
 
 
-**output
+**output**
 1. First item
 2. Second item
 3. Third item
