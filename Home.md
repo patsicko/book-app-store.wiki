@@ -1,5 +1,5 @@
 # Basic writing and formatting syntax
-### By Patrick
+##### By Patrick
 ##  How to create Headings with Markdown
 
 To create a heading, add one to six `#` symbols before your heading text. The number of `#` you use will determine the size of the heading.
@@ -59,4 +59,61 @@ Here is an example
 `![Patrick](https://pbs.twimg.com/media/FK-7LxOXMAArWL-.jpg)`
 
 ![Patrick](https://pbs.twimg.com/media/FK-7LxOXMAArWL-.jpg)
+
+### Lists
+**You can organize items into ordered and unordered lists.**
+
+**Ordered Lists**
+To create an ordered list, add line items with numbers followed by periods. The numbers don’t have to be in numerical order, but the list should start with the number one.
+eg:
+
+**Markdown
+1. First item
+2. Second item
+3. Third item
+4. Fourth item
+
+1. First item
+1. Second item
+1. Third item
+1. Fourth item
+
+1. First item
+8. Second item
+3. Third item
+5. Fourth item
+
+**output
+1. First item
+2. Second item
+3. Third item
+4. Fourth item
+
+**Markdown
+1. First item
+2. Second item
+3. Third item
+    1. Indented item
+    2. Indented item
+4. Fourth item
+
+**output
+1. First item
+2. Second item
+3. Third item
+    1. Indented item
+    2. Indented item
+4. Fourth item
+
+## Unordered Lists
+To create an unordered list, add dashes `(-)`, asterisks `(*)`, or plus signs `(+)` in front of line items. Indent one or more items to create a nested list.
+Eg:
+
+**Markdown
+- First item
+- Second item
+- Third item
+- Fourth item
+
+
 
