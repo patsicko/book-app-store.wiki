@@ -81,21 +81,7 @@ eg:
 3. Third item
 4. Fourth item
 
-`**Markdown
-1. First item
-2. Second item
-3. Third item
-    1. Indented item
-    2. Indented item
-4. Fourth item`
 
-**output
-1. First item
-2. Second item
-3. Third item
-    1. Indented item
-    2. Indented item
-4. Fourth item
 
 ## Unordered Lists
 To create an unordered list, add dashes `(-)`, asterisks `(*)`, or plus signs `(+)` in front of line items. Indent one or more items to create a nested list.
