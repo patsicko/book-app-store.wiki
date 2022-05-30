@@ -49,7 +49,7 @@ Consult [patsicko wiki on github for Markdown guide](https://github.com/patsicko
 You can display an image by adding `!` and wrapping the alt text in `[ ]`. Then wrap the link for the image in parentheses `()`.
 
 Here is an example
-`![Patrick](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmobile.twitter.com%2Fpatsicko&psig=AOvVaw0s7HEEgCB0V6rptDYvLS20&ust=1653973254377000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCNjnr9u4hvgCFQAAAAAdAAAAABAM)`
+`![Patrick](https://pbs.twimg.com/media/FK-7LxOXMAArWL-.jpg)`
 
 ![Patrick](https://pbs.twimg.com/media/FK-7LxOXMAArWL-.jpg)
 
