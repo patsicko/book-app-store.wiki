@@ -1,12 +1,12 @@
 
 # MARKDOWN SYNTAX GUIDE
 ##### By Patrick
-##What is markdown?
+## What is markdown?
 Markdown is a lightweight markup language for creating formatted text using a plain-text editor. 
  Markdown is widely used in blogging, instant messaging, online forums, [collaborative software](https://en.wikipedia.org/wiki/Collaborative_software),documentation pages, and [readme files](https://en.wikipedia.org/wiki/README).
 
 # Basic writing and formatting syntax
-__
+
 ##  How to create Headings with Markdown
 
 To create a heading, add one to six `#` symbols before your heading text. The number of `#` you use will determine the size of the heading.
@@ -96,4 +96,10 @@ eg:
 ## Unordered Lists
 To create an unordered list, add dashes `(-)`, asterisks `(*)`, or plus signs `(+)` in front of line items. Indent one or more items to create a nested list.
 
+## URLs and Email Addresses
+To quickly turn a URL or email address into a link, enclose it in angle brackets.
+
+<https://github.com/patsicko/markdown-guide/wiki>
+
+<patsicko@gmail.com>
 
