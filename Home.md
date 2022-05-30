@@ -44,5 +44,9 @@ You can create an inline link by wrapping link text in brackets [ ], and then wr
 
 Consult [patsicko wiki on github for Markdown guide](https://github.com/patsicko/book-app-store/wiki)
 
+## Add an image
+
+You can display an image by adding `!` and wrapping the alt text in `[ ]`. Then wrap the link for the image in parentheses `()`.
+
 ![laptop](https://cdn.vox-cdn.com/thumbor/pAkfWUklgMYuSpEqWnDP6wwHL2c=/0x33:640x393/1600x900/cdn.vox-cdn.com/assets/3813353/lenovox1carbon.jpg)
 
