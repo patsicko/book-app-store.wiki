@@ -67,21 +67,21 @@ Here is an example
 To create an ordered list, add line items with numbers followed by periods. The numbers don’t have to be in numerical order, but the list should start with the number one.
 eg:
 
-**Markdown
+`**Markdown
 1. First item
 2. Second item
 3. Third item
-4. Fourth item
+4. Fourth item`
 
-1. First item
+`1. First item
 1. Second item
 1. Third item
-1. Fourth item
+1. Fourth item`
 
-1. First item
+`1. First item
 8. Second item
 3. Third item
-5. Fourth item
+5. Fourth item`
 
 **output
 1. First item
